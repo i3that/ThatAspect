@@ -1,5 +1,6 @@
 {
   "name": "thataspect",
+  "description": "Primary digital interface for ThatAspect Ltd. Co.",
   "version": "0.1.0",
   "private": true,
   "scripts": {
