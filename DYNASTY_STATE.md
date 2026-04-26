@@ -13,7 +13,7 @@ company: ThatAspect Ltd. Co.
 type: Utah LLC
 banking: Mercury (primary)
 website: https://www.thataspect.com
-github: github.com/i3that/ThatAspect-website
+github: github.com/i3that/ThatAspect
 credit_score: ~705
 
 ## ACTIVE ASSETS
@@ -69,3 +69,7 @@ Family rotation system operational by Year 5 post-mission.
 - 2026-04-25: SBA Microloan Proposal generated (PDF, lender-ready)
 - 2026-04-25: DYNASTY_STATE.md created — canonical sync file v1.1
 - 2026-04-25: Dynasty Sync Protocol active across Claude + Copilot + Gemini
+- 2026-04-25: GitHub repo renamed → i3that/ThatAspect (public)
+- 2026-04-25: Vercel build verified READY — dpl_4JaYHBf5dayW4ULZujtofc9rwjUZ
+- 2026-04-25: Canonical state URL live — raw.githubusercontent.com/i3that/ThatAspect/main/DYNASTY_STATE.md
+- 2026-04-25: Branch protection active — feature branch + PR workflow enforced
